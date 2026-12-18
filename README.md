@@ -1,8 +1,8 @@
-# Tech Dictionary A — Android flashcard app
+# Software Engineering Dictionary — Android flashcard app
 
 Native Android app (Java + Android SDK, walang WebView) na may 80 Software Engineering terms sa letter A, nakasulat sa Tagalog, may larawan bawat card mula sa Wikipedia.
 
-- **APK:** `apk/TechDictionaryA.apk` (Android 5.0 pataas) — i-download sa phone at i-install (payagan ang "Install unknown apps").
+- **APK:** `apk/SoftwareEngineeringDictionary.apk` (Android 5.0 pataas) — i-download sa phone at i-install (payagan ang "Install unknown apps").
 - **Flashcards:** tap o "Baliktarin" para makita ang definition, paliwanag, halimbawa at main takeaway; swipe ← → para lumipat; "Alam ko na ✓" / "Ulitin pa"; Shuffle, Baliktad (definition muna), Hindi pa alam lang.
 - **Quiz:** 4 na pagpipilian, score at streak; Larawan + halimbawa → Term, Definition → Term, o Term → Main takeaway.
 - **Lahat:** lahat ng 80 terms na may larawan at search.

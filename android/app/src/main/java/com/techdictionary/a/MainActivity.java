@@ -129,10 +129,10 @@ public class MainActivity extends Activity {
         LinearLayout header = new LinearLayout(this);
         header.setOrientation(LinearLayout.VERTICAL);
         header.setPadding(dp(16), dp(12), dp(16), dp(6));
-        SpannableStringBuilder title = new SpannableStringBuilder("Tech Dictionary A");
-        title.setSpan(new ForegroundColorSpan(SKY), 16, 17, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
-        title.setSpan(new StyleSpan(Typeface.BOLD), 16, 17, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
-        TextView h1 = text(title, 30, WHITE);
+        SpannableStringBuilder title = new SpannableStringBuilder("Software Engineering Dictionary");
+        title.setSpan(new ForegroundColorSpan(SKY), 21, 31, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+        title.setSpan(new StyleSpan(Typeface.BOLD), 21, 31, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+        TextView h1 = text(title, 26, WHITE);
         h1.setTypeface(Typeface.create("sans-serif-light", Typeface.NORMAL));
         header.addView(h1);
         LinearLayout tabRow = new LinearLayout(this);
