@@ -1,0 +1,895 @@
+# backtracking | Backtracking | Maze | Maze — balik kapag dead end
+D Isang algorithm technique kung saan sinusubukan ang bawat posibleng daan nang sunod-sunod, at kapag nakarating sa mali o dead end, bumabalik ito sa nakaraang hakbang para sumubok ng ibang ruta.
+P May mga problemang hindi mo agad alam ang tamang sagot sa isang tingin lang (gaya ng Sudoku o paglabas sa maze).
+P Pumipili ka ng isang hakbang at susundan ito nang pasulong.
+P Kapag mali pala o naipit ka, babalik ka (backtrack) sa huling sangandaan at susubukan ang kabilang daan hanggang mahanap ang tamang solusyon.
+H Nasa loob ka ng maze. Pumasok ka sa kaliwang pasilyo pero may pader sa dulo. Hindi ka titigil doon — babalik ka sa pinagmulan at papasok naman sa kanang pasilyo.
+K Ang Backtracking ay ang matalinong "try, undo, and try another way" na paraan ng computer para makahanap ng tamang solusyon.
+
+# base64 | Base64 | Morse code | Isinasalin sa letra para maipadala
+D Isang encoding method na nagpapalit ng binary data (larawan, audio, PDF) papunta sa plain text na gawa lang sa 64 na karaniwang letra, numero, at simbolo.
+P May mga sistema (email, JSON APIs) na text lang ang kayang ipadala nang maayos — hindi raw binary files.
+P Isinasalin ng Base64 ang larawan sa napakahabang linya ng normal na letra at numero (A-Z, a-z, 0-9, +, /).
+P Pagdating sa tatanggap, isinasalin ito pabalik para lumabas ulit ang eksaktong larawan.
+H Parang pagpapadala ng isang bagay sa text message sa pamamagitan ng paglalarawan nito gamit lang ang mga letra sa keyboard — bubuuin ulit ito ng kausap mo mula sa binasa niya.
+K Ginagawang text-friendly ng Base64 ang files at images para ligtas silang maipadala sa mga sistemang text lang ang tinatanggap.
+
+# baseline | Baseline | Weighing scale | Timbang sa unang araw
+D Isang opisyal at na-approve na "starting point" (code version, performance speed, o project scope) na ginagamit para ikumpara ang mga susunod na pagbabago.
+P Bago mag-optimize o magdagdag ng features, kailangan mong malaman ang kasalukuyang lagay ng app.
+P Hal.: "Sa ngayon, naglo-load ang Home page sa 2.5 seconds." Iyan ang Baseline mo.
+P Pagkatapos magbago ng code, ikukumpara mo ang bagong bilis (hal. 1.2 seconds) sa baseline para mapatunayan kung bumuti o lumala.
+H Bago magsimula ng workout at diet, titimbang ka muna sa unang araw (hal. 70 kg) — para pagkalipas ng isang buwan, alam mo kung may nabawas o nadagdag.
+K Ang Baseline ang malinaw na panukat sa simula para malaman kung gumaganda o bumabagsak ang app sa bawat update.
+
+# batch-processing | Batch Processing | Laundry | Labahan nang sabay-sabay tuwing Sabado
+D Ang pagpapatakbo ng maraming magkakatulad na data o tasks nang isang bagsakan sa isang grupo (batch), karaniwang naka-schedule sa gabi o background nang walang direct user interaction.
+P May gawaing hindi kailangang tapusin habang naghihintay ang user (monthly billing, payroll).
+P Imbes na isa-isahin buong araw, iniipon muna lahat ng records.
+P Sa gabi kapag kaunti ang users, pinapatakbo ito nang isang bagsakan.
+H Imbes na labhan ang iisang medyas tuwing nadudumihan, iniipon mo muna lahat sa basket at nilalabhan nang sabay-sabay tuwing Sabado.
+K Tipid sa oras at lakas ng server ang Batch Processing dahil pinagsasama-sama nito ang malalaking gawain para gawin nang sabay sa background.
+
+# bdd | BDD (Behavior-Driven Development) | Handshake | Malinaw na kasunduan ng lahat
+D Isang Agile practice na naglalapit sa developers, QA, at business people sa pamamagitan ng pagsulat ng requirements sa simpleng English (Given / When / Then).
+P Madalas hindi nagkakaintindihan ang programmer at kliyente dahil masyadong teknikal ang coding terms.
+P Given: May ₱100 sa wallet ng user. When: Bumili siya ng ₱40 na item. Then: Dapat ₱60 na lang ang matira.
+P Naiintindihan ito ng kliyente at puwede pang gawing automated test ng developer.
+H Kasunduan sa bahay: "Kapag natapos mo ang assignment (Given), at ipinakita mo kay Nanay (When), puwede ka nang maglaro ng 1 oras (Then)."
+K Tinatanggal ng BDD ang maling pagkakaintindihan dahil isinusulat ang behavior ng app sa wikang naiintindihan ng lahat.
+
+# big-o | Big O Notation | Big O notation | Graph ng bilis ng paglaki ng trabaho
+D Mathematical notation (O(1), O(log n), O(n), O(n²)) na naglalarawan kung gaano kabilis tumataas ang oras o memory ng isang algorithm habang lumalaki ang input (n).
+P Hindi magandang sukatin ang bilis sa segundo lang dahil iba-iba ang bilis ng bawat laptop.
+P O(1): laging instant. O(n): dumarami nang pantay sa dami ng items. O(n²): sobrang bumabagal kapag lumaki ang data.
+P Tumutulong ito na pumili ng pinakaepektibong algorithm.
+H May hinahanap kang papel sa tumpok ng files. Kung alam mo agad ang exact drawer (O(1)), isang segundo lang. Kung isa-isa mong babasahin (O(n)), mas matagal kapag mas makapal ang tumpok.
+K Ang Big O Notation ang unibersal na "speed grade" ng algorithm para makita kung kakayanin nito ang malaking data.
+
+# binary-search | Binary Search | Binary search | Hatiin sa gitna nang paulit-ulit
+D Napakabilis na searching algorithm na naghahanap ng item sa nakaayos (sorted) na listahan sa pamamagitan ng paulit-ulit na paghati sa gitna.
+P Kailangan munang nakaayos ang listahan (hal. 1 hanggang 100).
+P Sisilip ka sa gitna (50). Kung mas malaki ang hinahanap (75), itatapon agad ang kaliwang kalahati (1–50).
+P Hahatiin ulit ang natitira hanggang mahanap ang eksaktong numero.
+H Larong "Hulaan ang numero mula 1 hanggang 100": hula 50, "mas mataas" — tanggal agad ang 1–50. Sa loob ng 7 hula, mahuhuli mo ang kahit anong numero!
+K Hinahati ng Binary Search ang nakaayos na listahan nang paulit-ulit para mahanap ang kailangan nang napakabilis.
+
+# bitwise | Bitwise Operation | Light switch | Hilera ng mga switch
+D Low-level operation na direktang gumagalaw sa indibidwal na bits (0 at 1) ng binary number gamit ang AND, OR, XOR, at NOT.
+P Normalmente, buong numero ang kino-compute (5 + 3 = 8).
+P Sa Bitwise, pinagbabangga ang mga 0 at 1 ng numero isa-isa sa bawat puwesto.
+P Sobrang bilis nito kaya ginagamit sa games, encryption, permissions, at microcontrollers (Arduino).
+H Dalawang hilera ng switch ng ilaw. Sa AND rule, iilaw lang ang posisyon kung saan parehong naka-on ang dalawang switch.
+K Direktang minamanipula ng Bitwise Operation ang 0 at 1 para sa napakabilis at tipid-sa-memory na kalkulasyon.
+
+# black-box-testing | Black Box Testing | Microwave oven | Pinipindot lang, hindi binubuksan ang loob
+D Uri ng testing kung saan sinusubukan ang functionality ng app batay lang sa inputs at outputs, nang hindi tinitingnan ang source code sa loob.
+P Itinuturing ang app na nakasaradong itim na kahon — hindi mo nakikita ang code sa loob.
+P Nagpapasok ka lang ng input (email at password, pindot Login).
+P Titingnan mo kung tama ang output. Kung mali, may bug — kahit hindi mo alam kung aling linya ang may kasalanan.
+H Bumili ka ng microwave at sinubukan kung umiinit ang pagkain sa 1 minute. Hindi mo na binuksan ang kaha para tingnan ang circuit board.
+K Tine-test ng Black Box Testing ang app mula sa mata ng user — nakatutok sa resulta, hindi sa code.
+
+# blocking | Blocking (Blocking Call) | Queue area | Huminto ang buong pila
+D Operasyon o function call na pumipigil sa pagpapatuloy ng program (thread) hanggang matapos ang kasalukuyang task.
+P Kapag tumawag ka ng Blocking function (mabagal na query, malaking file), hihinto ang code roon.
+P Walang ibang gawain ang makakausad sa thread na iyon hanggang dumating ang sagot.
+P Kung nangyari sa main screen thread, magfi-freeze o "Not Responding" ang app.
+H Cashier na tumangging tanggapin ang bayad ng iba habang naghihintay sa iisang taong naghahanap ng barya sa bag. Huminto ang buong pila.
+K Pinapahinto ng Blocking call ang ibang gawain hanggang matapos ito, kaya mag-ingat para hindi mag-hang ang app.
+
+# blue-green | Blue-Green Deployment | Bridge | Dalawang tulay — lipat lang ng trapiko
+D Release strategy na may dalawang magkaparehong live environments (Blue = luma, Green = bago); inililipat ang traffic sa Green kapag sigurado nang maayos.
+P Habang ginagamit ng lahat ang Blue, tine-test ang update sa hiwalay na kopya (Green).
+P Kapag pasado na ang Green, isang switch lang ng router — walang downtime!
+P Kung may kritikal na bug, ibabalik lang ang switch sa Blue sa loob ng ilang segundo.
+H Dalawang magkatabing tulay: dumadaan pa ang kotse sa luma (Blue) habang tinetesting ang bago (Green). Kapag matibay na, ililipat ang trapiko — walang naputol na biyahe.
+K Zero-downtime at ligtas ang release dahil madaling ibalik sa luma kung may pumalpak.
+
+# boilerplate | Boilerplate Code | Letter (message) | Pormal na simula at wakas ng sulat
+D Paulit-ulit at halos pare-parehong bahagi ng code na kailangang isulat sa iba't ibang files o projects para lang gumana ang basic setup.
+P Sa ilang languages (lalo na Java), bago makasulat ng totoong feature, kailangan munang magsulat ng mahabang setup code.
+P Hindi nito ginagawa ang espesyal na magic ng app — kailangan lang para magkakonekta ang lahat.
+P Ang paulit-ulit na starter code na iyon ang Boilerplate.
+H Ang "To whom it may concern..." at "Sincerely yours..." sa business letter. Pare-pareho sa bawat sulat; ang gitna lang ang totoong bagong mensahe.
+K Ang Boilerplate Code ay ang karaniwang "starter template" na paulit-ulit sa simula ng isang file o project.
+
+# bootstrap | Bootstrap (Bootstrapping) | Bootstrapping | Hilahin ang sarili pataas
+D Ang proseso ng pagpapaandar ng mas malaking system mula sa maliit at simpleng starter code o setup.
+P Pagbukas ng computer o app, wala pang nakaload na malalaking features.
+P May maliit na starter program na unang gumagana — naglo-load ng config, database connection, at iba pa hanggang mabuo ang app.
+P Ang "pagbangon sa sarili" na ito ang Bootstrapping.
+H Paggising sa umaga: babangon, maghihilamos, magkakape, magbibihis — maliliit na hakbang para "ma-load" ang buong araw mo.
+K Ang Bootstrapping ay ang serye ng maliliit na hakbang na nagpapaandar sa buong software o computer.
+
+# bottleneck | Bottleneck | Bottle | Makipot na leeg ng bote
+D Isang bahagi o resource (mabagal na query, mahinang CPU, masikip na network) na nagpapabagal sa buong performance ng system.
+P Kahit mabilis ang 90% ng code, kung may iisang mabagal na bahagi na dinadaanan ng lahat, doon babagal ang app.
+P Ang nakakasikip na bahaging iyon ang Bottleneck.
+P Ito ang unang hinahanap at inaayos kapag pinapabilis ang software.
+H Ang makipot na leeg ng bote: kahit gaano kalapad ang katawan, nakadepende pa rin sa liit ng butas kung gaano kabilis lalabas ang tubig.
+K Ang Bottleneck ay ang pinakamabagal na bahagi na humahatak pababa sa bilis ng buong app.
+
+# boundary-value | Boundary Value Analysis | Roller coaster | May height limit ang ride
+D Testing technique na nakatutok sa eksaktong "dulo" o hangganan ng valid at invalid na input dahil dito madalas lumabas ang bugs.
+P Hal.: form na tumatanggap ng edad 18 hanggang 60.
+P Ang tine-test ay ang mga dulo: 17 (labas), 18 (loob), 60 (loob), 61 (labas).
+P Dito madalas magkamali ang programmers — gaya ng < imbes na <=.
+H Height limit na 4 feet sa roller coaster: tutukan ang mga batang halos 4 feet — 3'11" (bawal) at 4'0" (puwede).
+K Hinuhuli ng Boundary Value Analysis ang "off-by-one" errors sa pag-test sa eksaktong dulo ng values.
+
+# brute-force | Brute Force | Combination lock | Subukan lahat: 000, 001, 002...
+D Direktang algorithm (o hacking approach) na sumusubok sa bawat posibleng solusyon isa-isa hanggang mahanap ang tama.
+P Walang matalinong shortcut — purong sipag at bilis ng computer.
+P Sa 4-digit PIN, susubukan ang 0000, 0001 ... hanggang 9999.
+P Siguradong mahahanap kung sapat ang oras, pero sobrang bagal kapag lumaki ang kumbinasyon (kaya dapat mahaba ang passwords!).
+H Nakalimutan mo ang code ng 3-digit padlock sa maleta, kaya sinubukan mo lahat mula 0-0-0 hanggang bumukas.
+K Sinusubukan ng Brute Force ang lahat ng posibleng sagot — epektibo sa maliliit na problema pero sobrang bagal sa malalaki.
+
+# backpressure | Backpressure | Dishwashing | "Sandali, puno na ang mesa!"
+D Mekanismo kung saan ang mabagal na receiver ay nagsasabi sa mabilis na sender na "Bagalan mo muna!" para hindi mapuno ang memory o bumagsak ang system.
+P Minsan mas mabilis magpadala ang isang service (10,000/sec) kaysa kaya ng kasunod (1,000/sec).
+P Kung walang kontrol, mapupuno ang buffer at magka-crash ang app.
+P Sa Backpressure, humihingi ng preno ang receiver para sumabay ang bilis sa kaya niya.
+H Mabilis maghagis ng plato ang tagahugas, kaya sinabi ng tagapunas: "Sandali, puno na ang mesa!" Babagal muna ang tagahugas.
+K Pinipigilan ng Backpressure ang overload kapag hindi tugma ang bilis ng nagpapadala at tumatanggap.
+
+# binary-tree | Binary Tree | Binary tree | Bawat node: hanggang 2 anak
+D Hierarchical data structure kung saan bawat node ay may pinakamarami nang dalawang anak — left child at right child.
+P Nakaayos na parang pabaliktad na puno mula sa root (pinakatuktok).
+P Bawat item ay may 0, 1, o hanggang 2 sanga sa ilalim.
+P Pinapabilis nito ang paghahanap at pag-organisa ng data (lalo sa Binary Search Trees).
+H Tournament bracket: mula sa Champion, dalawang team ang naglaban sa finals, at bawat isa ay galing sa dalawang naglaban sa semifinals.
+K Ang Binary Tree ay sanga-sangang lalagyan ng data na may hanggang dalawang sanga bawat item.
+
+# branching-strategy | Branching Strategy | Interchange (road) | Malinaw na lane para sa bawat direksyon
+D Napagkasunduang patakaran ng team kung paano gagawa, papangalanan, at magsasama-sama ng Git branches (hal. GitFlow o Trunk-Based Development).
+P Kapag 10–50 developers ang sabay gumagawa, magulo kung walang rule.
+P Hal.: "Bagong feature sa feature/ branch; bug fixes sa hotfix/; bawal mag-push direkta sa main."
+P Organisado ang trabaho at iwas sa sirang live code.
+H Traffic rules sa malaking intersection: may lane para sa kaliwa, diretso, at kanan — kaya hindi nagbabanggaan.
+K Ang Branching Strategy ay "traffic rules" ng team sa Git para malinis ang code kahit marami ang nagtutulungan.
+
+# bfs | Breadth-First Search (BFS) | Ripple tank | Alon na kumakalat pa-layer
+D Graph/tree traversal algorithm na dumadaan muna sa lahat ng magkakalevel na nodes bago bumaba sa mas malalim na level.
+P Puwedeng dumiretso sa pinakamalayo (Depth-First), o libutin muna ang pinakamalapit (BFS).
+P Sa BFS, unang tinitingnan ang direktang katabi (Level 1), tapos ang katabi nila (Level 2), pa-layer.
+P Perpekto ito sa paghanap ng pinakamaikling daan mula A papuntang B.
+H Nagtapon ka ng bato sa lawa: kumakalat ang alon nang pabilog — unang tinatamaan ang pinakamalapit, papalayo nang pantay.
+K Naghahanap ang BFS pa-level mula sa pinakamalapit, kaya mahusay sa pinakamaikling ruta.
+
+# breaking-change | Breaking Change | AC power plugs and sockets | Pinalitan ang hugis ng saksakan
+D Pagbabago sa code, library, o API na magiging sanhi ng error sa ibang apps na umaasa pa sa lumang bersyon o format.
+P Hal.: dating user.name, biglang ginawang user.fullName.
+P Lahat ng lumang apps na naghahanap ng user.name ay magka-crash o magpapakita ng blanko.
+P Kaya inilalabas ito kasama ng bagong major version (v1.0 → v2.0).
+H Pinalitan ang hugis ng lahat ng outlet nang hindi sinasabi — hindi na gagana ang lumang electric fan at charger mo.
+K Ang Breaking Change ay update na hindi tugma sa luma, kaya kailangang ipaalam at bigyan ng bagong major version.
+
+# bug-triage | Bug Triage | Triage | Triage sa emergency room
+D Proseso ng pagsusuri, pag-uuri, pagbibigay ng priority (critical, high, medium, low), at pag-assign ng bugs sa tamang developer.
+P Kapag 50 bugs ang nai-report, hindi kayang ayusin lahat nang sabay.
+P Inuuna ang nakakamatay (hindi gumagana ang bayaran!) bago ang maliit (2 pixels na tabinging icon).
+P Ibinibigay ang bawat bug sa tamang taong mag-aayos.
+H ER sa ospital: inuuna ang inaatake sa puso kaysa sa may maliit na galos sa daliri.
+K Tinutulungan ng Bug Triage ang team na unahin ang pinakamalala at pinakamahalagang bugs.
+
+# build-pipeline | Build Pipeline | Assembly line | Linya ng pagbuo ng kotse
+D Sunod-sunod at automated na hakbang (install dependencies, compile, test, package) na ginagawa ng CI/CD tool para gawing handang app ang bagong code.
+P Ang bagong code sa GitHub ay hindi pa agad handang i-release.
+P Kunin ang code → i-check ang syntax → patakbuhin ang tests → buuin ang installer/container.
+P Kapag pumalpak ang isang hakbang, titigil at sasabihin kung saan nagkamali.
+H Linya sa pabrika ng kotse: gulong → makina → pintura → test drive. Kapag pasado lahat, saka ibebenta.
+K Ang Build Pipeline ay automated na "assembly line" na sumusuri at bumubuo sa code bago i-release.
+
+# business-logic | Business Logic | Bank | Rulebook ng bangko
+D Ang bahagi ng code na naglalaman ng totoong patakaran, kalkulasyon, at proseso ng negosyo (tax, discount rules, sino ang puwedeng umutang).
+P Hiwalay ito sa disenyo ng screen (UI) at sa pagtatago ng data (Database).
+P Hal.: "Kapag lumampas sa ₱1,000, 10% discount; pero bawal pagsamahin sa ibang voucher."
+P Kapag nagbago ang promo o patakaran, ito ang ina-update.
+H Rulebook ng bangko tungkol sa interest at penalty. Kahit palitan ang pintura (UI) o filing cabinet (database), iyon pa rin ang patakaran.
+K Ang Business Logic ay "rulebook" sa code na nagpapatupad kung paano gumagana ang negosyo.
+
+# backward-compat | Backward Compatibility | Backward compatibility | Bagong console, kaya pa ang lumang laro
+D Kakayahan ng bagong bersyon ng software, API, o file format na gumana pa rin kasama ang lumang bersyon, files, o apps.
+P May users na nasa lumang v1.0 files o device pa rin.
+P Kung backward compatible ang update, mabubuksan pa rin ang lumang files nang walang error.
+P Hindi napipilitan ang users na itapon ang lumang gawa nila.
+H Bagong gaming console (PS5) na kaya pang maglaro ng lumang PS4 games. Hindi nasayang ang koleksiyon mo.
+K Nakakapag-upgrade ang software nang hindi nasisira ang lumang files at apps.
+
+# git-blame | Blame (git blame) | Magnifying glass | Detective ng bawat linya
+D Command sa version control (Git) na nagpapakita kung sino, kailan, at saang commit huling binago ang bawat linya ng file.
+P Kahit "blame" ang pangalan, hindi ito para maghanap ng masisisi kundi ng konteksto.
+P Makikita mo kung sinong teammate ang sumulat ng kakaibang linya at mababasa ang commit message.
+P Matatanong mo siya bakit ganoon bago mo ito baguhin.
+H Pagtingin sa "last edited by" sa shared school document para malaman kung sinong kagrupo ang tatanungin.
+K Ang git blame ay detective tool para malaman ang history at rason sa likod ng bawat linya.
+
+# buffer-overflow | Buffer Overflow | Jug | Pitsel na ibinuhos sa maliit na tasa
+D Bug at security vulnerability kapag mas maraming data ang ipinasok kaysa kaya ng buffer, kaya umaapaw ito at nasisira ang katabing memory.
+P May espasyo na 10 letters lang ang kasya para sa pangalan.
+P Kung walang check at pinasukan ng 50, aapaw ang sobrang 40 sa katabing memory.
+P Puwedeng mag-crash — o magamit ng hackers para maglagay ng malicious code.
+H Pagbuhos ng buong pitsel sa maliit na tasa: aapaw at mababasa pati ang laptop sa tabi.
+K Nangyayari ito kapag lumampas sa laki ng lalagyan ang data — puwedeng crash o security breach.
+
+# bug-bash | Bug Bash | Housekeeping | General cleaning bago dumating ang bisita
+D Nakatakdang oras kung saan tumitigil ang buong team (devs, designers, PMs, QA) para sabay-sabay maghanap ng maraming bugs hangga't kaya.
+P Kahit nag-test na ang QA, iba pa rin kapag maraming iba't ibang mata ang sabay pumipindot.
+P Ginagawang masayang paligsahan: itinatala ang anumang sira, typo, o nakakalitong screen.
+P Nahuhuli ang natatagong bugs bago maranasan ng users.
+H "General cleaning at inspection" ng buong pamilya bago ang piyesta — lahat tumitingin sa bawat sulok.
+K Ang Bug Bash ay team effort na parang treasure hunt ng bugs bago i-release.
+
+# bundler | Bundler (Module Bundler) | Suitcase | Lahat ng damit sa iisang maleta
+D Build tool (Webpack, Vite, esbuild) na pinagsasama ang maraming code files, styles, at images sa iilang optimized na files para mabilis ma-load.
+P Hinahati ng developer ang app sa daan-daang maliliit na files.
+P Pero sobrang bagal kung ida-download ng browser ang 300 files isa-isa.
+P Pinagsasama at pinapaliit (minify) ito ng Bundler.
+H Pag-empake ng 50 pirasong damit sa iisang maleta imbes na bitbitin nang hiwa-hiwalay.
+K Pinapabilis ng Bundler ang pag-load ng website sa pagsasama at pagpapaliit ng code files.
+
+# burndown | Burndown Chart | Burn down chart | Pababang linya ng natitirang trabaho
+D Visual graph sa Agile/Scrum na nagpapakita ng natitirang trabaho (vertical) kumpara sa natitirang araw ng sprint (horizontal).
+P Sa simula ng sprint, mataas ang natitirang trabaho (hal. 100 points).
+P Habang natatapos ang tasks, bumababa ang linya papuntang 0.
+P Isang tingin lang, alam kung nasa tamang bilis ang team.
+H Countdown ng pages na rerebyuhin bago ang exam: 100 pages, 5 araw — dapat 20 pages bawat araw.
+K Ang Burndown Chart ang visual tracker kung aabot ang team bago ang deadline.
+
+# bus-factor | Bus Factor | Bus | Ilang tao ang puwedeng mawala?
+D Sukatan ng risk: "Ilang developers ang kailangang biglang mawala bago huminto ang proyekto dahil sila lang ang nakakaalam ng code?"
+P Kung iisang tao lang ang nakakaalam ng payment system, Bus Factor = 1 — delikado!
+P Kapag nagkasakit o lumipat siya, mahihirapan ang kumpanya.
+P Kaya may Documentation, Code Reviews, at Pair Programming para tumaas ito.
+H Si Lola lang ang nakakaalam ng sikretong recipe ng lugaw at walang nakasulat na kopya.
+K Hindi dapat sa iisang tao lang nakasalalay ang kaalaman sa code — ibahagi at isulat ito.
+
+# binary-serialization | Binary Serialization | Barcode | Siksik na barcode imbes na sulat-kamay
+D Pag-convert ng data object (profile, listahan) sa siksik na bytes (hal. Protocol Buffers) para mabilis ipadala o itago.
+P Madalas text (JSON) ang ipinapadala — madaling basahin pero malaki at mabagal i-parse.
+P Sa Binary Serialization, napakaliit na bytes — hindi nababasa ng tao, pero sobrang bilis.
+P Pagdating sa kabila, ibinabalik ito (deserialization) bilang object.
+H Imbes na mahabang sulat-kamay (JSON), compact na barcode o ZIP (Binary) — mas maliit at mabilis i-scan.
+K Pinapabilis at pinapaliit nito ang paglipat ng data sa pagitan ng servers.
+
+# b-tree | B-Tree | Library | Karatula at shelf sa library
+D Self-balancing tree na ginagamit ng databases at file systems para mapabilis ang paghahanap, pagdagdag, at pagbura sa napakaraming data.
+P Mabagal kung isa-isang babasahin ang milyon-milyong records sa disk.
+P Malalapad ang "sangay" ng B-Tree (maraming keys bawat node, hindi lang dalawa).
+P Hindi ito tumataas nang sobra — kahit bilyon ang records, ilang hakbang lang ay nahahanap.
+H Library: karatula "A–F", tapos "C–D", tapos ang eksaktong shelf — tatlong hakbang lang.
+K Ang B-Tree ang lihim kung bakit nakakahanap ang databases sa milyon-milyong records sa ilang millisecond.
+
+# backbone | Backbone (Network Backbone) | Controlled-access highway | Expressway ng data
+D Ang pangunahin, napakabilis, at high-capacity na bahagi ng network na nagdudugtong sa data centers, routers, at sub-networks.
+P May maliliit na koneksyon ang bahay, opisina, at mobile towers.
+P Dumadaloy ang traffic sa malalaking fiber-optic "superhighway" — ang Backbone.
+P Sinusuportahan nito ang mabigat na daloy ng data sa pagitan ng lungsod at bansa.
+H NLEX o SLEX kumpara sa maliliit na kalsada ng barangay.
+K Ang Network Backbone ang pangunahing "expressway" ng data.
+
+# benchmarking | Benchmarking | Race track | Dalawang kotse sa iisang racetrack
+D Pagpapatakbo ng standardized tests para sukatin ang bilis, memory, at performance — at ikumpara sa iba o sa nakaraang bersyon.
+P Hindi sapat ang "Parang bumilis yata." Kailangan ng numero.
+P Pinapatakbo ang luma at bagong code sa parehong kundisyon at sinusukat ang ms at MB.
+P Nakakapili ang engineers batay sa ebidensya.
+H Dalawang kotse sa parehong racetrack at panahon, sinusukat gamit ang stopwatch.
+K Patas na pagsukat para patunayan gamit ang numero kung alin ang mas mabilis.
+
+# blob | Blob (Binary Large Object) | Warehouse | Selyadong kahon sa bodega
+D Malaking binary data (images, videos, audio, PDF) na itinatago bilang iisang file object sa database o cloud storage (hal. Amazon S3).
+P Sanay ang database sa maliliit na text at numero.
+P Masyadong malaki ang 10 MB na video para sa normal na cell.
+P Itinatago ito bilang Blob — malaking tipak ng bytes na madaling i-save at i-download.
+H Selyadong kahon sa bodega: hindi interesado ang bodegero sa laman; may label at ID lang para madaling kunin.
+K Ang Blob ay tawag sa malalaking media o file objects sa storage o database.
+
+# bounded-context | Bounded Context | Cheque | "Check" — iba ang kahulugan depende sa lugar
+D Konsepto sa Domain-Driven Design na nagtatakda ng hangganan kung saan ang isang salita o model ay may tiyak at pare-parehong kahulugan.
+P Ang "Product" sa Inventory ay may sukat at timbang; sa Sales, presyo at discount.
+P Kung pagsasamahin sa iisang higanteng class, sobrang gulo.
+P Hinahati ang system sa kahon (Sales, Shipping, Billing Context) na may malinaw na kahulugan sa loob.
+H "Check": sa bangko ay pambayad, sa chess ay banta sa hari, sa restaurant ay bill.
+K Hinahati ng Bounded Context ang malaking system para hindi magkalito ang mga models.
+
+# branch-coverage | Branch Coverage | Road junction | Subukan pareho: kaliwa at kanan
+D Testing metric na sumusukat kung ilang porsyento ng lahat ng desisyon sa code (true at false paths ng if/else) ang nasubukan ng tests.
+P Hindi sapat na madaanan ang linya; kailangang masubukan ang lahat ng sagot.
+P Ang if (edad >= 18) ay may dalawang sanga: true (adult) at false (minor).
+P Kung edad 20 lang ang tinest, 50% lang ang Branch Coverage.
+H Sangandaan na may kaliwa at kanan — hindi sapat na kaliwa lang ang dinaanan mo.
+K Sinusukat nito kung nasubukan ang lahat ng oo at hindi sa loob ng code.
+
+# brownfield | Brownfield Project | Renovation | Renovation habang may nakatira
+D Project na ginagawa sa ibabaw ng luma at umiiral na sistema (legacy code), kaya kailangang mag-adjust sa lumang patakaran, bugs, at limitasyon.
+P Kabaligtaran ng Greenfield (blangkong papel).
+P May gumaganang app na ginagamit ng customers — hindi puwedeng burahin at ulitin.
+P Unti-unting nagdadagdag o nagmo-modernize nang hindi nasisira ang gumagana.
+H Renovation ng lumang bahay habang nakatira ang pamilya — may tubig, kuryente, at bubong pa rin araw-araw.
+K Pagpapaganda sa umiiral na software nang hindi nasisira ang gumagana na.
+
+# bug-bounty | Bug Bounty | Locksmithing | Premyo sa makakabukas ng vault
+D Programa kung saan nagbibigay ng pera o reward ang kumpanya sa ethical hackers na nakakahanap at nagre-report ng security bugs.
+P Hindi kayang makita ng sariling security team ang lahat ng butas.
+P Binabayaran ang magagaling na hackers para mag-report nang pribado.
+P Naaayos ang butas bago maabuso ng masasamang loob.
+H May-ari ng bangko sa mga expert locksmith: "Kung mabubuksan ninyo ang vault at sasabihin sa amin, may malaking premyo."
+K Legal at bayad na pagtutulungan ng kumpanya at ethical hackers para sa ligtas na software.
+
+# backdoor | Backdoor | Window | Lihim na bintana sa likod na walang lock
+D Nakatagong daan sa software o system na nilalagpasan ang normal na security checks para makapasok nang walang pahintulot.
+P Karaniwan, kailangan ng username, password, at OTP.
+P Ang Backdoor ay lihim na code o password — minsan para sa testing, o inilagay ng hacker.
+P Sobrang delikado dahil kapag natuklasan, mapapasok ang buong system nang hindi napapansin.
+H May steel door at CCTV sa harap, pero may lihim na bintana sa likod na walang lock.
+K Ang Backdoor ay lihim at mapanganib na daanan na lumalampas sa normal na security.
+
+# binary-heap | Binary Heap | Binary heap | Laging nasa tuktok ang pinaka-priority
+D Binary tree kung saan laging nasa root ang pinakamaliit (Min-Heap) o pinakamalaking (Max-Heap) value, kaya mabilis makuha ang pinaka-priority.
+P Hindi kailangang naka-sort lahat kung "Sino ang pinakamataas ngayon?" lang ang tanong.
+P Bawat magulang na node ay mas malaki (o mas maliit) sa dalawa niyang anak.
+P Laging nasa itaas ang kailangan mo kahit libo-libo ang nakapila.
+H ER sa ospital: basta laging nasa unahan ng pila ang pinaka-kritikal.
+K Perpekto kapag gusto mong mabilis makuha ang pinakamataas o pinakamababang priority.
+
+# bitmask | Bitmask | DIP switch | Panel ng maliliit na toggle switch
+D Technique na gumagamit ng iisang binary number para magtago at mag-check ng maraming true/false settings nang sabay gamit ang bitwise operations.
+P May 4 na permissions: Read, Write, Delete, Share.
+P Imbes na 4 na variables, 4 na bits sa iisang numero (1010 = may Read at Delete).
+P Sobrang tipid sa memory at mabilis i-check ng CPU.
+H Panel na may 4 na toggle switch: isang sulyap (ON-OFF-ON-OFF), alam mo na kung aling ilaw ang bukas.
+K Pinagsasama ng Bitmask ang maraming oo/hindi flags sa iisang maliit na numero.
+
+# blocklist | Blocklist (Blacklisting) | Security guard | Listahan ng "Bawal pumasok"
+D Security list ng IP addresses, emails, domains, files, o users na awtomatikong hinaharang ng system.
+P Karaniwan bukas ang app sa lahat.
+P Kapag may spammer, hacker, o bot, idinadagdag siya sa Blocklist.
+P Sa susunod na subok, agad siyang itataboy.
+H Listahan ng "Bawal pumasok" sa guardhouse — normal na bisita puwede, pero hindi ang nanggulo dati.
+K Hinaharang ng Blocklist ang kilalang masama habang pinapapasok ang iba.
+
+# branch-prediction | Branch Prediction | Railroad switch | Inihahanda na ang riles pakaliwa
+D Feature ng modernong CPU na hinuhulaan nang maaga kung aling sanga ng if/else ang tatakbo para hindi masayang ang oras.
+P Hindi pa alam ng CPU kung true o false hanggang matapos ang compute.
+P Imbes na maghintay, nanghuhula na ito base sa nakaraang resulta at naghahanda.
+P Kung tama, napakabilis; kung mali, itatapon at uulitin sa tamang sanga.
+H Driver ng tren na 99% kaliwa ang daan sa sangandaan — inihahanda na niya agad ang riles pakaliwa.
+K Pinapabilis ang code sa matalinong panghuhula sa susunod na hakbang ng if/else.
+
+# build-server | Build Server | Server room | Malinis at neutral na makina ng team
+D Hiwalay na computer o cloud server na ang trabaho ay mag-compile, magpatakbo ng tests, at bumuo ng builds tuwing may bagong code.
+P Sa laptop ng developer, puwedeng makaapekto ang iba-ibang settings o lumang files.
+P Laging malinis at pare-pareho ang setup ng Build Server (Jenkins, GitHub Actions, CircleCI).
+P Dito binubuo ang official installer para patunayang gumagana sa labas ng laptop.
+H Official test kitchen ng bakery chain — dito sinusubukan ang final tinapay para pare-pareho ang lasa.
+K Neutral at malinis na computer kung saan official na binubuo at tine-test ang software.
+
+# bytecode | Bytecode | Sheet music | Nota na kayang tugtugin ng kahit anong instrumento
+D "Nasa gitnang" compiled code (hindi human text, hindi rin machine code ng iisang CPU) na pinapatakbo ng virtual machine tulad ng JVM o Python.
+P Ang machine code para sa Intel ay hindi gagana sa ARM o Mac.
+P Isinasalin muna ang source code sa Bytecode — compact at unibersal.
+P Ang Virtual Machine sa bawat device ang magpapatakbo nito.
+H Music sheet: hindi ito ang tunog, pero kaya itong tugtugin ng piano, gitara, o biyolin.
+K Pinapayagan ng Bytecode ang "write once, run anywhere."
+
+# bft | Byzantine Fault Tolerance (BFT) | Byzantine fault | Mga heneral na may traydor sa grupo
+D Kakayahan ng distributed network (blockchains, aerospace) na magkasundo nang tama kahit may ilang node na sira, nagsisinungaling, o nanloloko.
+P Sa normal na systems, "baka mag-offline ang server" lang ang iniisip.
+P Mas malala: buhay ang server pero nagpapadala ng magkakaibang sagot.
+P Gumagamit ang BFT ng botohan at consensus para tama pa rin ang desisyon ng nakararami.
+H Mga heneral na nakapalibot sa lungsod; may isang traydor na nagpapadala ng magkaibang utos, pero may sistema silang pang-verify.
+K Mapagkakatiwalaan ang network kahit may ilang miyembrong sira o nanloloko.
+
+# bare-metal | Bare Metal | House | Buong bahay, walang kahati
+D Pisikal na computer o server na direktang nagpapatakbo ng OS at software nang walang virtualization layer.
+P Sa karaniwang Cloud, hinahati ang iisang server sa maraming virtual computers.
+P May apps na sobrang bigat (big databases, game servers) na ayaw maghati ng lakas.
+P Sa Bare Metal, solo mo ang CPU, RAM, at hard drive.
+H Pag-upa ng buong bahay at lupa kumpara sa isang kuwarto sa condo — walang kapitbahay na kahati sa kuryente.
+K Pinakamataas at solo na lakas ng hardware dahil walang virtual layer o kahati.
+
+# beacon | Beacon (Bluetooth / Web Beacon) | Lighthouse | Parola na paulit-ulit na umiilaw
+D Maliit na device o code snippet na tahimik na nagpapadala ng signal para ipaalam ang lokasyon, presensya, o user event.
+P Ang Bluetooth beacon ay nagbo-broadcast ng ID para malaman ng phone kung malapit ka sa tindahan.
+P Ang web beacon ay maliit na request kapag isinara mo ang page para ma-save ang analytics.
+P Magaan at hindi kumakain ng maraming data o battery.
+H Parola sa baybayin na paulit-ulit umiilaw para malaman ng barko kung nasaan sila.
+K Magaan na signal na nagpapaalam ng lokasyon o event nang hindi nakakaabala.
+
+# bipartite-graph | Bipartite Graph | Bipartite graph | Dalawang grupo, linya lang sa pagitan nila
+D Graph kung saan nahahati ang nodes sa dalawang grupo, at ang edges ay mula lang sa isang grupo papunta sa kabila.
+P Grupo A: Drivers. Grupo B: Pasahero.
+P Linya lang sa pagitan ng Driver at Pasahero — hindi pasahero sa pasahero.
+P Ginagamit sa job matching, ride-hailing, at recommendations.
+H Pagpapares ng estudyante at school clubs: guhit mula sa bata papunta sa club na sinalihan niya.
+K Pinapadali ang pagma-match ng dalawang magkaibang grupo (users at products, drivers at riders).
+
+# bloom-filter | Bloom Filter | Bloom filter | "Siguradong wala" o "malamang meron"
+D Mabilis at tipid-sa-memory na data structure na sumasagot ng "Siguradong WALA" o "MALAMANG narito."
+P Mabigat kung ilalagay sa RAM ang 1 bilyong usernames para lang i-check.
+P Gumagamit ng maliit na bit array para masabi agad kung siguradong bakante (100% tama!).
+P Kung "malamang narito," saka lang magche-check sa totoong database.
+H Guard sa labas ng venue: kung walang ticket sa unang tingin, uwi agad; kung mukhang meron, titingnan pa nang mabuti sa loob.
+K Napakabilis na "unang filter" na umiiwas sa mabagal na paghahanap para sa siguradong wala.
+
+# box-model | Box Model (CSS Box Model) | Picture frame | Litrato, matte, frame, at pagitan
+D Layout rule kung saan bawat HTML element ay kahong may apat na layers: Content, Padding, Border, at Margin.
+P Content — ang mismong text o larawan.
+P Padding — espasyo sa loob, pagitan ng content at border.
+P Border — linya sa paligid. Margin — espasyo sa labas na naglalayo sa katabi.
+H Nakakuwadrong litrato: litrato = content, puting matte = padding, kahoy na frame = border, layo sa katabing painting = margin.
+K Ang apat-na-layer na formula kung paano sinusukat at pinaglalayo ang lahat sa webpage.
+
+# build-tool | Build Tool | Sous-chef | Assistant ng chef na may checklist
+D Program (Make, Gradle, Maven, Cargo, npm) na namamahala sa pag-compile, pag-download ng libraries, pagpapatakbo ng tests, at paggawa ng app package.
+P Sa malalaking projects, may 50 libraries at maraming steps.
+P Binabasa ng Build Tool ang recipe file at ginagawa lahat nang sunod-sunod at pare-pareho.
+P Iwas sa paulit-ulit na manual setup.
+H Kitchen assistant na may checklist: isang sigaw ng "Prepare Dinner!", siya na ang maghahanda ng lahat sa tamang pagkakasunod.
+K Automated na tagapamahala ng lahat ng nakakapagod na hakbang sa pagbuo ng software.
+
+# busy-waiting | Busy Waiting (Spinlock) | Road trip | "Nandiyan na ba tayo?"
+D Paulit-ulit na nagtatanong ang thread o CPU loop kung tapos na ang kundisyon (while (!ready) {}), kaya gising at gumagamit ng CPU habang naghihintay.
+P Gustong hintaying mabakante ang resource bago magpatuloy.
+P Hindi natutulog ang CPU — milyon-milyong beses nagtatanong: "Tapos na ba?"
+P Okay lang sa ilang nanoseconds; kapag matagal, sayang ang battery.
+H Batang paulit-ulit nagtatanong bawat 2 segundo sa biyahe: "Nandiyan na ba tayo?"
+K Hindi-mapakaling paghihintay na nag-uubos ng lakas; iwasan kapag matagal.
+
+# bounds | Bounds (Upper / Lower Bound) | Traffic congestion | 20 minuto hanggang 90 minuto
+D Ang Upper Bound ay pinakamabagal na posibleng limit ng algorithm (pinakamasamang kaso); ang Lower Bound ay pinakamaliit na kailangang trabaho.
+P Gusto ng engineers malaman ang ligtas na hangganan ng performance.
+P Upper Bound (Big O): "Hindi lalampas sa ganitong kabagal."
+P Lower Bound (Big Ω): "Kailangan ng kahit ganito karaming hakbang."
+H Biyahe papuntang opisina: lower bound 20 minuto (hatinggabi), upper bound 90 minuto (bagyo at rush hour).
+K Ipinapakita ang "pinakamabilis" at "pinakamabagal" na inaasahang takbo ng algorithm.
+
+# backoff | Back-off (Exponential Backoff) | Telephone | Busy ang linya — maghintay bago tumawag ulit
+D Error-handling strategy kung saan nagre-retry ang app pero pinahahaba ang paghihintay sa bawat subok (1s → 2s → 4s → 8s).
+P Kapag nag-overload ang server, pumapalya ang requests.
+P Kung walang pahinga ang retry ng libo-libong apps, lalo itong babagsak.
+P Humihinga muna ang app nang mas matagal sa bawat bagsak para makarekober ang server.
+H Busy ang linya ng kaibigan mo: hindi ka magre-redial nang 100 beses; 1 minuto, tapos 5, tapos 15.
+K Unti-unting pinapahaba ang pagitan ng retry para hindi lalong lumubog ang server.
+
+# endianness | Big-Endian vs Little-Endian | Endianness | Alin ang nauuna sa memory
+D Dalawang paraan ng pag-aayos ng bytes sa memory: sa Big-Endian, nauuna ang pinakamalaking byte; sa Little-Endian, ang pinakamaliit.
+P Ang malaking numero ay nangangailangan ng maraming bytes.
+P Big-Endian: gaya ng normal na pagbasa — 12 muna bago 34.
+P Little-Endian: baliktad — 34 muna bago 12 (karaniwan sa Intel/AMD at ARM).
+H Ang petsa: 2026-12-18 (pinakamalaki muna) o 18-12-2026 (pinakamaliit muna). Pareho ang petsa, iba ang ayos.
+K Tinutukoy kung alin ang nauuna sa memory — pinakamalaki o pinakamaliit na bahagi ng numero.
+
+# binary-protocol | Binary Protocol | Two-way radio | Maiikling radio codes ng piloto
+D Network protocol na nagpapadala ng data bilang siksik na raw bytes (gRPC, HTTP/2) sa halip na text na nababasa ng tao (JSON, XML).
+P Madaling basahin ang text protocols: {"user": "Ana"}.
+P Pero mas mabigat at mas matagal basahin ng makina.
+P Ang Binary Protocol ay mas mabilis at tipid sa bandwidth — ideal sa real-time games at microservices.
+H Dalawang piloto na nag-uusap gamit ang maiikling radio codes imbes na mahabang essay.
+K Pinapabilis at pinapaliit ang palitan ng data dahil naka-optimize para sa computers.
+
+# blameless-postmortem | Blameless Postmortem | Wet floor sign | "Wet Floor" sign, hindi sisihan
+D Pormal na review pagkatapos ng malaking outage o bug kung saan sinusuri kung ano ang nangyari at paano maiiwasan — nang hindi naninisi.
+P Kapag natatakot mapagalitan ang engineers, itinatago nila ang pagkakamali.
+P Itinuturing na nasa sistema o proseso ang problema, hindi sa iisang tao.
+P "Paano pinayagan ng tools na mangyari ito, at anong safety check ang idaragdag?"
+H May nadapa sa madulas na sahig: imbes na sisihin, pinupunasan at naglalagay ng "Wet Floor" sign.
+K Ginagawang aral ang bawat aberya para tumibay ang system imbes na takutin ang team.
+
+# bottom-up | Bottom-Up Approach | Brick | Mula sa maliliit na bricks pataas
+D Paraan ng pagdidisenyo kung saan nagsisimula sa pinakamaliliit na bahagi at pinagsasama hanggang mabuo ang buong system.
+P Kabaligtaran ng Top-Down (malaking blueprint pababa).
+P Gagawa at magte-test muna ng maliliit na piraso — isang add() function o button component.
+P Kapag gumagana, pinagkakabit para mabuo ang mas malalaking features.
+H Pagtatayo ng bahay mula sa bricks: pinagtitibay muna ang pundasyon at maliliit na pader.
+K Binubuo ang software mula sa maliliit at subok nang piraso pataas.
+
+# bug-report | Bug Report | Auto mechanic | Malinaw na sabihin sa mekaniko
+D Kumpletong dokumento o ticket ng natuklasang error — steps to reproduce, expected result, actual result, at screenshots/logs.
+P Hindi nakakatulong ang "Sira ang app, ayusin ninyo!"
+P Nakalista ang eksaktong ginawa, anong phone/browser, ano dapat ang nangyari, at ano ang totoong nangyari.
+P Mabilis itong mauulit at maaayos ng developer.
+H Sa mekaniko: "Kapag pumreno ako nang mabilis sa ulan, tumutunog ang kanang gulong sa harap" — hindi lang "Sira kotse ko."
+K Pinapabilis ng malinaw na Bug Report ang pag-aayos dahil kumpleto ang clues.
+
+# bulkhead | Bulkhead Pattern | Bulkhead (partition) | Selyadong kwarto ng barko
+D Resilience pattern kung saan hinahati ang resources (servers, thread pools, connections) sa magkakahiwalay na compartments para hindi madamay ang buong app kapag bumagsak ang isa.
+P Kung iisang pool lang ang Search, Chat, at Checkout, babagsak pati Checkout kapag nag-overload ang Search.
+P Bawat mahalagang feature ay may sariling pool.
+P Kahit mag-crash ang isa, gumagana pa ang iba.
+H Selyadong kwarto (bulkheads) ng barko: kapag nabutas ang isa, hindi kakalat ang tubig sa buong barko.
+K Kinukulong ang sira sa iisang bahagi para hindi kumalat ang crash.
+
+# bom | Byte Order Mark (BOM) | Label | Sticker na "Basahin mula kanan pakaliwa"
+D Hindi nakikitang character (U+FEFF) sa simula ng text file na nagsasabi kung anong Unicode encoding (UTF-8, UTF-16) at endianness ang gamit.
+P Kailangang malaman ng computer kung paano babasahin ang bytes ng file na may iba't ibang wika o emojis.
+P Ang BOM ay maliit na "tag": "Basahin mo ako gamit ang UTF-8!"
+P Minsan nagdudulot ito ng nakatagong bug sa scripts o CSV parsers.
+H Sticker sa unang pahina ng libro: "Japanese ito, basahin mula kanan pakaliwa." Kung hindi nabasa, garbled ang lahat.
+K Hindi nakikitang tag sa text file na nagsasabi kung paano babasahin ang characters.
+
+# baas | BaaS (Backend as a Service) | Food court | Stall na may kuryente at cashier na
+D Cloud model (Firebase, Supabase) na nagbibigay ng nakahandang backend — database, authentication, storage, APIs — para makatutok agad sa app features.
+P Dati, kailangang mag-set up ng sariling server, database, at login mula sa wala.
+P Sa BaaS, handa na lahat sa cloud — maliit na config code lang.
+P Sobrang bilis para sa startups, solo developers, at prototypes.
+H Pagrenta ng stall sa food court na may kuryente, tubig, mesa, at cashier — magluluto at magbebenta ka na lang.
+K Pinapabilis ang paggawa ng app dahil naka-manage na sa cloud ang backend.
+
+# data-binding | Binding (Data Binding) | Mirror | Salamin — sumasabay agad
+D Technique na awtomatikong nagkokonekta sa data (state) at UI, kaya kapag nagbago ang isa, kusang nag-a-update ang kabila.
+P Dati, kailangang manu-manong sabihin sa screen na baguhin ang label.
+P Sa Data Binding, magkadugtong na sila.
+P One-way: data → screen. Two-way (input form): pag-type sa screen, nagbabago rin ang variable.
+H Salamin: kapag ngumiti ka, ngumingiti rin agad ang repleksyon nang hindi inuutusan.
+K Awtomatikong pagtutugma ng data at screen — wala nang manual UI updates.
+
+# bitrate | Bitrate | Pointillism | Mas maraming tuldok, mas malinaw
+D Dami ng bits na pinoproseso o ipinapadala bawat segundo (kbps, Mbps), karaniwan sa audio, video streaming, at networking.
+P Mataas na bitrate = mas maraming detalye, mas malinaw ang video at audio.
+P Pero kailangan ng mas mabilis na internet.
+P Kapag mahina ang internet, ibinababa ang bitrate para tuloy-tuloy pa rin.
+H Pintor na may 1 segundo: 10 patak ng pintura (mababa) ay malabo; 1,000 patak (mataas) ay napakalinaw.
+K Sukatan ng detalye bawat segundo — mas mataas, mas malinaw pero mas mabigat sa data.
+
+# boolean-algebra | Boolean Algebra | Logic gate | AND, OR, NOT
+D Matematika na gumagamit lang ng true/false (1/0) at logical operators (AND, OR, NOT) para sa desisyon sa code at digital circuits.
+P "Kung naka-login AND may load AND NOT naka-block, payagang tumawag."
+P Ang patakaran sa likod ng AND, OR, NOT ay Boolean Algebra.
+P Ito ang pundasyon ng logic gates sa microchips at CPUs.
+H "Makakalaro ka sa labas kung tapos ang assignment AND hindi umuulan." Kung isa lang ang totoo, hindi ka makakalabas.
+K Ang matematika ng AND, OR, at NOT sa likod ng lahat ng desisyon sa code at hardware.
+
+# branching-factor | Branching Factor | Branch | Ilang sanga bawat sanga
+D Sa tree o graph, ang dami ng direktang sanga o children mula sa isang node.
+P Sa Binary Tree, branching factor = 2.
+P Sa Chess AI, 20–30 posibleng kasunod na tira bawat galaw.
+P Mas mataas, mas mabilis lumobo ang daan na kailangang suriin.
+H Puno ng mangga: kung bawat sanga ay nahahati sa 2, madaling bilangin; kung 10, sobrang bilis kumapal.
+K Sinasabi kung gaano kabilis sumasanga at lumalaki ang problema bawat hakbang.
+
+# bug-density | Bug Density | Pothole | Lubak bawat kilometro
+D Quality metric na sumusukat ng dami ng bugs sa isang sukat ng code (bugs bawat 1,000 linya o KLOC).
+P Hindi patas ikumpara ang 10 bugs sa 500-line app at 10 bugs sa 100,000-line system.
+P Kinukwenta para makita kung aling module ang pinakasira kumpara sa laki.
+P Ang may mataas na bug density ang unang nire-refactor o dinadagdagan ng tests.
+H 5 lubak sa 100-meter na kalsada ay pangit; 5 lubak sa 50-km expressway ay maayos pa rin.
+K Kinukumpara ang dami ng bugs sa totoong laki ng code.
+
+# build-cache | Build Cache | Jigsaw puzzle | Palitan lang ang napunit na piraso
+D Imbakan ng resulta ng nakaraang build steps para ang binagong bahagi lang ang i-compile ulit.
+P Puwedeng 15–30 minuto ang buong build mula zero.
+P Madalas iisang maliit na file lang ang binago.
+P Naaalala ng tool ang hindi ginalaw at ginagamit ulit — ilang segundo na lang!
+H 100-piece poster na napunit ang isang corner: ang corner lang ang papalitan, hindi ang buong poster.
+K Sobrang pinapabilis ang build dahil hindi inuulit ang hindi nagbago.
+
+# byte-stream | Byte Stream | Garden hose | Tubig na dumadaloy sa hose
+D Tuloy-tuloy na daloy ng raw bytes na binabasa o isinusulat nang sunod-sunod sa pagitan ng program at file, keyboard, o network.
+P Hindi ibinabagsak sa RAM nang isang bagsakan ang malaking file.
+P Dumadaloy ito nang paunti-unti — isang piraso muna, tapos ang kasunod.
+P Kaya kayang magbasa ng malalaking files kahit maliit ang RAM.
+H Tubig sa hose: hindi mo binubuhat ang buong tanke — unti-unting dumadaloy habang ginagamit.
+K Pagbasa at paglipat ng malaking data nang paunti-unti nang hindi napupuno ang memory.
+
+# backend-framework | Back-end Framework | Prefabricated home | Pre-cut house kit
+D Nakahandang software skeleton (Express.js, Django, Spring Boot, Laravel) na may standard structure at helpers para sa server-side apps.
+P Pare-pareho ang pangangailangan ng back-end apps: routing, database, security.
+P Imbes na gawin mula zero, gumagamit ng framework na may pundasyon na.
+P Makakatutok agad sa features at business logic.
+H Pre-cut house kit: naka-cut na ang haligi, pader, at bintana — ikakabit at pipinturahan mo na lang.
+K Pinapabilis ang server-side apps dahil handa na ang istruktura at tools.
+
+# binary-file | Binary File | Hex dump | Garbled kapag binuksan sa Notepad
+D File (.exe, .jpg, .mp3, .pdf) na nagtatago ng data sa raw binary format na hindi direktang mababasa ng tao sa text editor.
+P Ang .txt o .py ay malinaw basahin sa Notepad.
+P Ang binary file sa Notepad ay kakaibang halo-halong simbolo.
+P Kailangan ng tamang app (photo viewer, music player) para maipakita nang tama.
+H Music sheet kumpara sa diary: kung hindi ka marunong magbasa ng nota, hindi mo maiintindihan — pero kapag tinugtog, lalabas ang kanta.
+K File na para sa computer at specialized apps, hindi para sa mata ng tao.
+
+# bit-rot | Bit Rot (Software Rot) | Rust | Kinalawang kahit hindi ginagalaw
+D Unti-unting pagkasira o pagkawala ng compatibility ng gumaganang software kahit walang gumalaw sa code — dahil nagbabago ang OS, libraries, at kapaligiran.
+P Perpekto ang app noong 2020.
+P Pagdating ng 2026, nag-update na ang phones, APIs, at security standards.
+P Hindi sumabay ang app kaya unti-unting nagka-error.
+H Kotseng nakaparada nang 5 taon: hindi nabangga, pero flat na ang gulong, drained ang battery, at kinalawang.
+K Kailangan pa rin ng regular na maintenance at updates ang software.
+
+# boxing | Boxing / Unboxing | Gift wrapping | Candy sa loob ng gift box
+D Pagbalot ng primitive value (int = 5) sa loob ng object (Boxing), at pagkuha ulit ng simpleng value palabas (Unboxing), sa Java at C#.
+P May data structures na objects lang ang tinatanggap.
+P Sa Boxing, isinisilid ang 5 sa object wrapper (Integer(5)).
+P Sa Unboxing, binubuksan para makuha ang purong 5 sa mabilis na math.
+H Candy na inilagay sa gift box para maipadala (Boxing), at binuksan ng kausap mo para kainin (Unboxing).
+K Pinagkakasundo ang simpleng numero at object-based tools sa code.
+
+# message-broker | Broker (Message Broker) | Post office | Post office ng backend
+D Middleman service (RabbitMQ, Apache Kafka) na tumatanggap, nag-aayos, at nagpapasa ng mensahe sa pagitan ng applications o microservices.
+P Magulo kung bawat isa sa 10 microservices ay direktang tatawag sa 9 na iba.
+P Ipinapadala lang ng Order Service ang balita sa iisang gitnang serbisyo.
+P Ang broker ang maghahatid sa Inventory, Email, at Delivery kahit abala o offline ang isa.
+H Post office: iiwan mo lang ang sulat, sila na ang mag-sort at maghatid sa tamang address.
+K Ang "post office" ng backend na naghahatid ng mensahe nang ligtas at organisado.
+
+# bugfix | Bugfix | Tap (valve) | Pag-aayos ng tumutulong gripo
+D Nakapokus na pagbabago sa code (o patch) na ang layunin ay ayusin ang isang bug nang walang bagong feature.
+P Hindi nito dinadagdagan ang kaya ng app — tinatama lang ang sira.
+P Ginagawa sa maliit na branch (fix/login-crash) na may test para hindi na bumalik.
+P Huling numero ng version ang tinataasan (v1.2.0 → v1.2.1).
+H Pagpapaayos ng tumutulong gripo — hindi bagong extension ng bahay.
+K Maliit at nakatutok na update na nag-aayos ng partikular na error.
+
+# build-automation | Build Automation | Bread machine | Bread maker — isang pindot lang
+D Paggamit ng scripts at tools para awtomatikong gawin ang paulit-ulit na hakbang — compile, tests, installers, deployments.
+P Sa manual na 10 steps, madaling may makaligtaan.
+P Isinusulat ang lahat ng hakbang sa config file nang isang beses.
+P Sa isang command o push, perpektong uulitin ng computer ang proseso.
+H Bread maker: ilagay ang harina, tubig, yeast — siya na ang magmamasa, magpapaalsa, at magbe-bake.
+K Tinatanggal ang human error at manual steps sa paghahanda ng software.
+
+# security-bypass | Bypass (Security Bypass) | Emergency exit | Fire exit na nakalimutang isara
+D Paglusot sa security check, login, o restriction nang hindi natutupad ang tamang patakaran o permiso.
+P May patakaran ang app: "mag-login muna," "admin lang."
+P Ang Bypass ay kahinaan kung saan makakalusot sa shortcut — direktang URL o binagong value sa request.
+P Kaya laging tsine-check sa server side ang bawat permission.
+H May guard at scanner sa main entrance ng concert, pero bukas ang fire exit sa gilid — pumasok nang libre ang mga tao.
+K Butas sa software na nagpapahintulot lumusot sa proteksiyon.
+
+# backend-routing | Back-end Routing | Telephone switchboard | Pindot 1 para Sales, 2 para Billing
+D Mekanismo sa server na sumusuri sa URL path at HTTP method (GET /users, POST /login) at nagtuturo kung aling function ang sasagot.
+P Iisang server ang tumatanggap ng lahat ng uri ng requests.
+P Kailangang malaman ang gagawin sa /products kumpara sa /checkout.
+P Parang traffic signage na nagpapadala ng request sa tamang handler.
+H Operator ng telepono: pindot 1 para Sales, 2 para Billing, 3 para Support.
+K Tagapaghatid ng bawat request papunta sa tamang function.
+
+# binary-encoding | Binary Encoding | Braille | Braille — kahulugan sa bawat tuldok
+D Pagpapalit ng impormasyon (text, numero, media) sa structured na 0 at 1 ayon sa tiyak na patakaran.
+P On (1) at off (0) lang ang naiintindihan ng hardware.
+P May rule kung paano isusulat ang 25, ang letrang A, o ang kulay na pula bilang bytes.
+P Kapag pareho ang rule ng nagpadala at tumanggap, nababasa ulit ang orihinal.
+H Pagbasa ng Braille o sheet music: kapag alam ninyo ang kahulugan ng bawat tuldok, magkakaunawaan kayo.
+K Napagkasunduang sistema para isalin ang data sa 0 at 1 nang hindi nasisira ang kahulugan.
+
+# boolean-flag | Boolean Flag | Flag | Nakataas o nakababang flag
+D Simpleng true/false variable na ginagamit bilang "switch" para i-control kung naka-on o naka-off ang isang feature o kundisyon.
+P Kailangang tandaan kung tapos na ang isang bagay — isLoggedIn = true, isLoading = false.
+P Nagsisilbing palatandaan sa code.
+P Madaling itanong sa if statement kung gagawin o lalampasan.
+H Pulang flag sa mailbox: nakataas (true) = may bagong sulat; nakababa (false) = wala.
+K Simpleng true/false switch para kontrolin at bantayan ang estado ng feature.
+
+# broadcast | Broadcast | Loudspeaker | Announcement sa buong school
+D Pagpapadala ng mensahe sa network nang sabay-sabay sa lahat ng connected devices, hindi sa iisang receiver lang.
+P Karaniwan, isa-sa-isa ang usapan (Unicast).
+P Sa Broadcast, ibinubuga sa buong network ang mahalagang anunsyo.
+P Lahat ng nakikinig ay makakatanggap ng kopya nang sabay.
+H Announcement speaker sa mall o school: isang salita sa mikropono, rinig agad ng lahat.
+K Iisang mensahe, sabay-sabay sa lahat ng devices o users sa network.
+
+# brotli | Brotli | Vacuum packing | Vacuum-seal bag
+D Modernong compression algorithm (gawa ng Google) na nagpapaliit sa HTML, CSS, at JavaScript para mas mabilis ma-download kaysa gzip.
+P Mas maliit ang file, mas mabilis lumabas ang website.
+P Kinokopress ang paulit-ulit na salita at patterns bago ipadala.
+P Binubuksan agad ng browser — tipid sa data at mas mabilis.
+H Vacuum-seal bag para sa makapal na kumot: lumiliit para magkasya sa maleta, bumabalik sa normal pagdating.
+K Pinapaliit ang web files para bumilis ang websites at makatipid sa data.
+
+# bug-tracking | Bug Tracking System | Kanban board | Order board ng kusina
+D Tool (Jira, Linear, GitHub Issues, Trello) para i-record, i-assign, i-track, at pamahalaan ang bugs mula pagkakita hanggang maayos.
+P Sa chat o sticky notes, siguradong may matatabunan.
+P Bawat bug ay may ticket at status: Open, In Progress, In Review, Closed.
+P Kita ng buong team kung sino ang gumagawa at ano ang natitira.
+H Order board sa fast-food kitchen: malinaw kung alin ang ginagawa, luto na, at naibigay na.
+K Walang nakakalimutang sira at malinaw ang estado ng bawat bug.
+
+# burst-traffic | Burst Traffic | Crowd | Biglang dagsa ng tao
+D Biglaan at panandaliang pagdagsa ng napakaraming users o requests sa loob ng ilang segundo o minuto.
+P Halos tahimik ang app buong araw.
+P Sa 12:00 PM ng ticket sale, sabay pipindot ang 50,000 katao.
+P Kaya may Auto-scaling, Caching, at Rate Limiting para hindi bumagsak.
+H Recess bell: tahimik ang canteen, pagkalipas ng 10 segundo ay daan-daang estudyante na ang pumipila.
+K "Tsunami ng users" na sumusubok sa tibay ng server.
+
+# byte-alignment | Byte Alignment (Memory Alignment) | Parking space | Pantay na parada sa iisang slot
+D Pag-aayos ng data sa memory sa address na divisible sa sarili nitong sukat (multiples ng 4 o 8 bytes) para makuha ng CPU sa iisang basa.
+P Binabasa ng CPU ang RAM nang pa-chunks (hal. tig-8 bytes).
+P Kung ang 4-byte integer ay nahati sa dalawang chunks, dalawang beses magbabasa ang CPU.
+P Kaya inilalagay nang pantay — kahit may kaunting padding.
+H Kotseng nakaipit sa guhit ng dalawang slot kumpara sa pantay sa iisang slot.
+K Mas mabilis ang pagbasa ng CPU dahil pantay ang puwesto ng data.
+
+# bst | Binary Search Tree (BST) | Binary search tree | Kaliwa maliit, kanan malaki
+D Binary tree na may rule: lahat ng values sa kaliwa ay mas maliit sa parent, lahat sa kanan ay mas malaki.
+P Hindi na kailangang hanapin ang lahat isa-isa.
+P Kung 40 ang hinahanap at nasa 50 ka, pakaliwa agad — tapon ang buong kanan.
+P Napakabilis maghanap, magdagdag, at magbura.
+H "Higher or Lower": nasa 50 ka at 25 ang hinahanap — pakaliwa agad, hindi na papansinin ang 51–100.
+K Maayos ang posisyon ng data (kaliwa maliit, kanan malaki) para mabilis mahanap.
+
+# bit-flip | Bit Flip | Cosmic ray | Biglang bumaliktad ang 0 at 1
+D Biglaan at hindi inaasahang pagbaliktad ng bit (0 → 1 o 1 → 0) dahil sa hardware glitch, init, o electrical interference.
+P Isang tuldok lang, pero kayang baguhin ang numero, letra, o instruction.
+P Kung naging 1 ang 0 sa permission flag, puwedeng mag-error o mag-crash.
+P Gumagamit ang servers ng checksums at ECC memory para matukoy at maitama.
+H Light switch na biglang bumaliktad mag-isa dahil sa pagyanig o kuryente.
+K Biglaang pagbaliktad ng 0 o 1 na nagdudulot ng kakaibang bug o sirang file.
+
+# black-hole-routing | Black Hole Routing (Null Routing) | Paper shredder | Shredder para sa scam letters
+D Network security technique kung saan itinatapon ang nakakapinsalang traffic (DDoS) sa "dead end" route nang walang sagot sa sender.
+P Sayang sa lakas kung sasagutin pa ang bawat umaatakeng bot.
+P "Lahat ng traffic galing sa masamang IP na ito, ihulog sa basurahan."
+P Walang error — nawawala lang, kaya mabilis pa rin para sa totoong users.
+H Mailbox na may shredder sa loob para sa scam letters — diretso nagugutay.
+K Tahimik na itinatapon ang masamang traffic para hindi bumagsak ang server.
+
+# code-block | Block (Code Block) | Recipe | Kahon ng magkakasamang hakbang
+D Grupo ng linya ng code na pinagsasama bilang iisang unit — nakakulong sa { ... } o pare-parehong indent (Python).
+P Sinasabi kung aling linya ang magkakasama sa if, for loop, o function.
+P Kung totoo ang if, tatakbuhin ang buong block; kung mali, lalampasan lahat.
+P Ito rin ang nagtatakda ng scope ng local variables.
+H Recipe: "Kung maalat ang sabaw, gawin lahat ito: [magdagdag ng tubig; pakuluan ng 2 minuto; tikman ulit]."
+K Pagpapangkat ng linya ng code para patakbuhin o laktawan nang sabay.
+
+# build-flag | Build Flag (Compiler Flag) | Knob | Iba't ibang setting, iisang makina
+D Option o switch na ibinibigay sa compiler o build tool (-O2, --debug, --release) para baguhin kung paano bubuuin ang software.
+P Iisang source code, iba-ibang output depende sa sitwasyon.
+P --debug: malinaw ang error messages habang nagde-debug.
+P --release: tinatanggal ang extra checks para pinakamabilis at pinakamagaan.
+H Buttons sa washing machine: "Delicate" o "Heavy Duty" — iisang makina, iba ang takbo.
+K Binabago ang paraan ng pagbuo — madaling i-debug o mabilis kapag ilalabas.
+
+# bug-reproduction | Bug Reproduction | Television set | Ulitin ang sira sa harap ng technician
+D Sadyang pag-uulit ng nai-report na bug sa parehong kondisyon para mapatunayang totoo at maintindihan bago ayusin.
+P Pinakamahirap ayusin ang bug na hindi mo mapalitaw ulit.
+P Sinusundan ang bawat hakbang ng user (data, browser, pindot) hanggang lumabas ang error.
+P Kapag na-reproduce, mahahanap ang mali at mapapatunayang naayos.
+H "Minsan namamatay ang TV kapag pinindot ang Volume Up." Pipindutin ito ng technician para makita mismo.
+K Unang hakbang sa debugging — kailangan munang makita ulit ang sira.
+
+# bundle-size | Bundle Size | Backpack | Bigat ng backpack sa pag-akyat
+D Kabuuang laki (KB o MB) ng pinagsama-samang JavaScript, CSS, at code na kailangang i-download para gumana ang web app.
+P Mas maliit, mas mabilis bumukas — lalo sa mobile data at lumang phone.
+P Lumolobo kapag nagdagdag ng malalaking libraries.
+P Binabantayan gamit ang code splitting at tree shaking.
+H Bigat ng backpack sa pag-akyat ng bundok: magaan, mabilis; mabigat, mabilis mapagod.
+K Maliit na Bundle Size = mas mabilis na website at mas magandang karanasan.
+
+# pass-by | Pass by Reference vs Pass by Value | Photocopier | Photocopy o live na link?
+D Sa By Value, kopya lang ng data ang ipinapasa sa function (ligtas ang orihinal); sa By Reference, ang mismong orihinal ang ipinapasa (mababago rin).
+P By Value: gumagawa ng duplicate; hindi gagalaw ang orihinal kahit baguhin sa loob.
+P By Reference: itinuturo ang mismong lalagyan sa memory; magbabago rin ang orihinal.
+P Mahalagang intindihin para maiwasan ang hindi sinasadyang bugs.
+H By Value: photocopy ng assignment — kahit punitin, buo ang original. By Reference: link sa live Google Doc — binura niya, nawala rin sa iyo.
+K By Value = kopya; By Reference = mismong orihinal ang hinahayaang galawin.
+
+# backend-testing | Back-end Testing | Inspection | Inspector na pumapasok sa kusina
+D Testing na nakatutok sa hindi nakikitang bahagi — databases, APIs, servers, security, data integrity — nang hindi dumadaan sa UI.
+P Kahit maganda ang buttons, sira pa rin kung mali ang sine-save o pumapalya ang API.
+P Direktang nagpapadala ng requests sa API o nagche-check ng database tables.
+P Madalas gamit ang Postman, Pytest, o SQL checks.
+H Health inspector na pumapasok sa kusina para i-check ang kalan, karne sa ref, at timpla — hindi lang tumitikim sa mesa.
+K Sinisiguro na matibay, tama, at ligtas ang database at logic sa likod ng screen.
+
+# bgp | BGP (Border Gateway Protocol) | Air traffic control | GPS ng buong internet
+D Pangunahing routing protocol ng internet na nagsasabi sa malalaking networks (ISPs, cloud providers) kung alin ang pinakamagandang daan ng data.
+P Libo-libong magkakahiwalay na networks ang bumubuo sa internet.
+P Kailangang malaman ng routers kung saang fiber cables idadaan ang data mula Pilipinas papuntang US.
+P Nagpapalit ng ruta ang BGP kapag may naputol na linya o sobrang traffic.
+H Air traffic system na nagtuturo ng pinakamaikli at ligtas na ruta, at nagpapalit kapag may bagyo.
+K Ang "postal GPS" ng internet na nagkokonekta sa malalaking networks at bansa.
+
+# bit-bucket | Bit Bucket | Null device | /dev/null — tahimik na basurahan
+D Slang para sa "virtual basurahan" (/dev/null sa Linux) kung saan itinatapon ang hindi kailangang output para tuluyang mawala.
+P May scripts na naglalabas ng napakaraming logs na hindi kailangan.
+P Ipinapadala ito sa Bit Bucket para hindi makita o maitago.
+P Anumang ihulog doon ay binubura agad nang walang reklamo.
+H Maliit na paper shredder sa ilalim ng mesa para sa junk mail.
+K Ang "tahimik na basurahan" ng computer para sa output na hindi kailangan.
+
+# black-box-reuse | Black-Box Reuse | Air conditioning | Ikabit at gamitin, hindi binabaklas
+D Paggamit muli ng existing component o library nang hindi binubuksan o binabago ang source code — gamit lang ang public interface o docs.
+P Hindi na kailangang i-edit ang bawat linya ng package.
+P Babasahin lang ang docs: "Ipasa ang petsa, ibabalik ang formatted string."
+P Mas madaling i-update kapag may security patch.
+H Ready-made na aircon: ikabit at gamitin ang remote — hindi babaklasin ang makina.
+K Gamitin at i-update ang subok nang libraries nang hindi kinakalkal ang loob.
+
+# build-number | Build Number | Lot number | Batch number sa kahon
+D Natatangi at tumataas na numero (#142, 20261218.3) bawat build para matukoy kung aling code snapshot ang na-test o na-release.
+P Kahit iisang version (v2.1.0), puwedeng 10–20 builds habang nag-aayos.
+P "Huwag nang i-test ang #140; i-test ang #142 dahil doon naayos ang bug."
+P Iwas kalituhan sa pagre-report ng errors.
+H Batch number sa ilalim ng kahon ng gamot o biscuit — alam kung aling araw at makina ginawa.
+K Eksaktong serial number ng bawat build para malaman kung alin ang pinakabago.
+
+# bulk-transfer | Bulk Data Transfer | Moving company | Isang cargo truck, isang biyahe
+D Malakihang paglipat ng napakaraming records o files (GB hanggang TB) gamit ang optimized na batches imbes na paisa-isang requests.
+P Aabutin ng oras ang 1 milyong magkakahiwalay na INSERT queries.
+P Iniipon sa malalaking tipak o compressed files at ibinubuhos nang minsanan.
+P Karaniwan sa migrations, backups, at analytics warehouses.
+H Lilipat ng bahay: isang malaking cargo truck imbes na 500 biyahe na may tig-isang libro.
+K Pinapabilis ang paglipat ng malaking data sa pagdala nang bultuhan.
+
+# bytecode-verification | Bytecode Verification | Airport security | X-ray scanner sa airport
+D Security check ng virtual machine (JVM) bago patakbuhin ang bytecode, para matiyak na hindi sira o lumalabag sa memory rules.
+P Puwedeng ma-tamper o masira ang bytecode habang dina-download.
+P "Tama ba ang data types? Wala bang nagnanakaw ng memory?"
+P Kapag pasado, saka papayagang tumakbo.
+H X-ray scanner at guard sa airport bago sumakay — chine-check ang maleta para ligtas ang biyahe.
+K Built-in security inspector na sumusuri kung ligtas ang code bago patakbuhin.
+
+# twos-complement | Two's Complement | Odometer | Odometer: 000 paatras = 999
+D Pinakakaraniwang paraan ng pag-represent ng positive at negative numbers sa binary para simple at mabilis ang arithmetic sa CPU.
+P Walang minus sign ang hardware — paano isusulat ang -5?
+P Binabaliktad ang lahat ng 0 at 1, tapos +1 (ang unang bit ang palatandaan ng positive o negative).
+P Kayang mag-subtract gamit lang ang addition circuit — walang dobleng zero.
+H Lumang odometer: nasa 000 at umatras ng 1, nagiging 999 (na parang -1).
+K Matalinong paraan para itago ang negative numbers at pabilisin ang subtraction.
+
+# balking | Balking Pattern | Elevator | Puno ang elevator — aatras na lang
+D Concurrency pattern kung saan agad umaatras ang object o function kapag nakita nitong hindi tama o hindi handa ang estado ng system.
+P Hal. doble-dobleng pag-click sa "Pay Now."
+P Chine-check agad: "Tumatakbo na ba ito?"
+P Kung oo, hihinto at babalik nang walang ginagawa.
+H Puno at mahaba ang pila sa elevator: imbes na sumiksik, aatras ka at maghahagdan.
+K Pinipigilan ang dobleng trabaho o maling aksyon kapag hindi pa handa ang system.
+
+# bankers-algorithm | Banker's Algorithm | Bank teller | Maingat na manager ng bangko
+D Resource allocation at deadlock avoidance algorithm sa OS na sumusuri bago magbigay ng resources kung mananatiling ligtas ang system.
+P Kung sabay humingi ng memory ang maraming programs, puwedeng maipit lahat (deadlock).
+P "Kung ibibigay ko ang RAM kay A, may sapat pa ba para matapos si B?"
+P Kung ligtas, ibibigay; kung delikado, maghihintay muna.
+H Manager ng bangko na hindi nagpapautang ng lahat sa iisang customer para may reserba sa iba.
+K Laging nasa "safe state" ang resources para maiwasan ang deadlock.
+
+# bsp | Binary Space Partitioning (BSP) | Binary space partitioning | Hatiin ang mapa para iguhit lang ang nakikita
+D Geometric data structure na paulit-ulit hinahati ang 2D o 3D space sa dalawa para mabilis malaman kung aling objects ang nakikita (3D games, graphics).
+P Napakaraming pader, bahay, at puno sa 3D game world.
+P Sayang sa GPU kung iguguhit pati ang nasa likod mo o likod ng pader.
+P Hinahati ng BSP ang mapa sa binary zones para iguhit lang ang nasa harap ng camera.
+H Kuwartong hinati ng kurtina: kung nasa kaliwa ka, hindi muna kailangang ayusin ang kanan dahil hindi nakikita.
+K Pinapabilis ang 3D graphics sa pagguhit lang ng talagang nakikita.
+
+# bit-banging | Bit Banging | Door knocker | Kumatok sa eksaktong ritmo
+D Low-level technique sa embedded systems (Arduino) kung saan software ang nagpa-on at nagpa-off sa pin nang napakabilis para gayahin ang protocol (UART, SPI).
+P Karaniwan, may built-in hardware chip para sa signals.
+P Kung ubos ang hardware pins, ang programmer mismo ang nagte-timer at nagbubukas-sara ng HIGH/LOW bawat microsecond.
+P Flexible pero kumakain ng oras ng CPU.
+H Imbes na automatic doorbell, ikaw mismo ang kakatok sa eksaktong ritmo para gayahin ang signal.
+K Purong software timing para gayahin ang hardware signals kapag walang dedicated chip.
+
+# sat | Boolean Satisfiability Problem (SAT) | Wedding | Seating plan sa kasal na may 100 patakaran
+D Problema na nagtatanong: "May kombinasyon ba ng true/false values na magpapagawa sa isang mahabang Boolean formula na maging true?"
+P Sa 3 variables, madaling subukan lahat.
+P Sa 1,000 rules at 500 variables (chip verification, scheduling, dependency resolution), napakahirap.
+P Gumagamit ng SAT Solvers para mahanap agad ang sagot.
+H Seating plan sa kasal: "Ayaw ni Tita A katabi si Tito B; si Pinsan C malapit sa pinto..." — may upuan bang susunod sa lahat?
+K Matematikal na puso ng automated planners, schedulers, at dependency checkers.
+
+# boyer-moore | Boyer-Moore Algorithm | Book | Tumalon kapag siguradong hindi tugma
+D Napakabilis na string-search algorithm na nagko-compare mula dulo pakaliwa at tumatalon nang malaki kapag walang tugma.
+P Karaniwan, isa-isang letra ang usad sa paghahanap.
+P Sinisilip muna ang huling letra ng hinahanap na salita.
+P Kung wala ang letrang iyon, tumatalon agad — hindi na binabasa ang lahat ng letra.
+H Hinahanap ang "DRAGON" at nakita ang "Z" sa ika-6 na puwesto — walang Z sa DRAGON, kaya lalampasan ang anim na letra.
+K Pinapabilis ang Ctrl+F sa matalinong pagtalon sa siguradong hindi tugma.
+
+# branch-and-bound | Branch-and-Bound | Shoe store | "Minimum ₱2,000 dito" — alis agad
+D Algorithm paradigm sa optimization na hinahati ang solusyon (branching) at agad pinuputol (pruning) ang sangang siguradong mas pangit sa pinakamagandang nahanap na (bounding).
+P Hal. pinakamaikling ruta ng truck sa 20 bahay.
+P Naglalagay ng Bound: "May nahanap na akong 15 km na ruta."
+P Kung sa ika-5 bahay pa lang ay 16 km na ang bagong ruta, puputulin agad.
+H May ₱1,500 na sapatos ka na; sa ikalawang tindahan "Minimum ₱2,000 dito" — alis ka agad.
+K Mabilis makahanap ng pinakamagandang solusyon sa maagang pagtapon sa talong opsiyon.
+
+# bufferbloat | Bufferbloat | Waiting room | Sobrang habang waiting room
+D Network problem kung saan sobrang laki ng buffers ng routers kaya naiipon ang data sa pila — nagdudulot ng mataas na lag sa video calls at games.
+P Inisip na mas maganda ang malaking buffer para walang mawalang packet.
+P Kapag may nagda-download, napupuno ito at naiipit ang maliliit pero importanteng packets (boses sa Zoom).
+P Mataas ang speed test pero sobrang lag kapag nag-uusap o naglalaro.
+H Waiting room na puno ng 100 taong may ubo — naiipit sa likod ang kailangan ng agarang tulong.
+K Nagdudulot ng lag ang sobrang habang pila sa router; kailangan ng matalinong queue management.

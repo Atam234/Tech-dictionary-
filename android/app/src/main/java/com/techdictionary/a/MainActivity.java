@@ -66,7 +66,7 @@ public class MainActivity extends Activity {
             GOOD = 0xFF1E5A45, BAD = 0xFF5A2236;
 
     static class Card {
-        String id, t, d, h, k, c, fit, src;
+        String id, t, d, h, k, c, fit, src, l;
         List<String> p = new ArrayList<>();
     }
 
@@ -76,6 +76,9 @@ public class MainActivity extends Activity {
     final List<String> order = new ArrayList<>();
     final Random rnd = new Random();
     SharedPreferences prefs;
+    String letter = "A";
+    final String[] LETTERS = {"A", "B", "Lahat"};
+    final Button[] letterBtns = new Button[3];
     int idx = 0, mode = 0, best = 0, score = 0, streak = 0, qtype = 0;
     boolean rev = false, only = false, flipped = false, flipping = false;
 
@@ -148,6 +151,16 @@ public class MainActivity extends Activity {
         LinearLayout.LayoutParams trp = new LinearLayout.LayoutParams(-1, -2);
         trp.topMargin = dp(8);
         header.addView(tabRow, trp);
+        LinearLayout lrow = new LinearLayout(this);
+        lrow.setGravity(Gravity.CENTER_VERTICAL);
+        lrow.addView(text("Letra:", 14, MUTE), gap(-2, -2));
+        for (int i = 0; i < LETTERS.length; i++) {
+            final String L = LETTERS[i];
+            letterBtns[i] = button(L, PANEL, WHITE);
+            letterBtns[i].setOnClickListener(v -> setLetter(L));
+            lrow.addView(letterBtns[i], gap(i == 2 ? dp(84) : dp(52), dp(40)));
+        }
+        header.addView(lrow, margins(-1, -2, 0, dp(8), 0, 0));
         root.addView(header);
 
         content = new FrameLayout(this);
@@ -160,7 +173,8 @@ public class MainActivity extends Activity {
         content.addView(vList);
 
         setContentView(root);
-        setMode(prefs.getInt("mode", 0));
+        mode = prefs.getInt("mode", 0);
+        setLetter(letter);
     }
 
     // ---------- data ----------
@@ -178,7 +192,7 @@ public class MainActivity extends Activity {
                 Card c = new Card();
                 c.id = o.getString("id"); c.t = o.getString("t"); c.d = o.getString("d");
                 c.h = o.getString("h"); c.k = o.getString("k"); c.c = o.getString("c");
-                c.fit = o.optString("fit", "cover"); c.src = o.optString("src", "");
+                c.fit = o.optString("fit", "cover"); c.src = o.optString("src", ""); c.l = o.optString("l", "A");
                 JSONArray p = o.getJSONArray("p");
                 for (int j = 0; j < p.length(); j++) c.p.add(p.getString(j));
                 cards.add(c);
@@ -200,12 +214,13 @@ public class MainActivity extends Activity {
         only = prefs.getBoolean("only", false);
         best = prefs.getInt("best", 0);
         qtype = prefs.getInt("qtype", 0);
+        letter = prefs.getString("letter", "A");
     }
 
     void save() {
         prefs.edit().putString("known", join(known)).putString("order", join(order))
                 .putInt("idx", idx).putBoolean("rev", rev).putBoolean("only", only)
-                .putInt("best", best).putInt("qtype", qtype).putInt("mode", mode).apply();
+                .putInt("best", best).putInt("qtype", qtype).putInt("mode", mode).putString("letter", letter).apply();
     }
 
     static String join(Iterable<String> it) {
@@ -214,11 +229,28 @@ public class MainActivity extends Activity {
         return sb.toString();
     }
 
+    boolean inLetter(Card c) { return "Lahat".equals(letter) || letter.equals(c.l); }
+
+    List<Card> letterCards() {
+        List<Card> r = new ArrayList<>();
+        for (Card c : cards) if (inLetter(c)) r.add(c);
+        return r;
+    }
+
     List<String> deck() {
-        if (!only) return order;
         List<String> d = new ArrayList<>();
-        for (String id : order) if (!known.contains(id)) d.add(id);
+        for (String id : order) if (inLetter(byId.get(id)) && (!only || !known.contains(id))) d.add(id);
         return d;
+    }
+
+    void setLetter(String L) {
+        if (!L.equals(letter)) { letter = L; idx = 0; qAns = null; }
+        for (int i = 0; i < LETTERS.length; i++) {
+            boolean on = LETTERS[i].equals(letter);
+            letterBtns[i].setBackground(round(on ? PINK : PANEL, 12));
+            letterBtns[i].setTypeface(on ? Typeface.DEFAULT_BOLD : Typeface.DEFAULT);
+        }
+        setMode(mode);
     }
 
     // ---------- flashcards ----------
@@ -306,8 +338,12 @@ public class MainActivity extends Activity {
         cardFrame.removeAllViews();
         cardFrame.setRotationY(0);
         flipped = false;
-        knownTxt.setText("Alam na: " + known.size() + " / " + cards.size() + "  ·  swipe ← →");
-        progress.setProgress(known.size());
+        List<Card> lc = letterCards();
+        int kn = 0;
+        for (Card c : lc) if (known.contains(c.id)) kn++;
+        knownTxt.setText((letter.equals("Lahat") ? "Lahat" : "Letter " + letter) + " · Alam na: " + kn + " / " + lc.size() + "  ·  swipe ← →");
+        progress.setMax(Math.max(1, lc.size()));
+        progress.setProgress(kn);
         toggleStyle(btnRev, rev);
         toggleStyle(btnOnly, only);
         if (d.isEmpty()) {
@@ -555,10 +591,11 @@ public class MainActivity extends Activity {
 
     void newQ() {
         List<Card> pool = new ArrayList<>();
-        for (Card c : cards) if (!only || !known.contains(c.id)) pool.add(c);
-        if (pool.isEmpty()) pool.addAll(cards);
+        List<Card> lc = letterCards();
+        for (Card c : lc) if (!only || !known.contains(c.id)) pool.add(c);
+        if (pool.isEmpty()) pool.addAll(lc);
         qAns = pool.get(rnd.nextInt(pool.size()));
-        List<Card> others = new ArrayList<>(cards);
+        List<Card> others = new ArrayList<>(lc);
         others.remove(qAns);
         Collections.shuffle(others, rnd);
         qOpts = new ArrayList<>(others.subList(0, 3));
@@ -685,13 +722,15 @@ public class MainActivity extends Activity {
     void filterList() {
         String q = search.getText().toString().trim().toLowerCase();
         filtered.clear();
-        for (Card c : cards) if (q.isEmpty() || (c.t + " " + c.d).toLowerCase().contains(q)) filtered.add(c);
+        for (Card c : letterCards()) if (q.isEmpty() || (c.t + " " + c.d).toLowerCase().contains(q)) filtered.add(c);
         gridAdapter.notifyDataSetChanged();
     }
 
     void openCard(String id) {
         only = false;
-        idx = order.indexOf(id);
+        if (!inLetter(byId.get(id))) { letter = byId.get(id).l; }
+        idx = deck().indexOf(id);
+        setLetter(letter);
         setMode(0);
     }
 

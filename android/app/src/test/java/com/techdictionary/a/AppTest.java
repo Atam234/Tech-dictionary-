@@ -38,7 +38,16 @@ public class AppTest {
         MainActivity a = ctl.get();
         View root = a.getWindow().getDecorView().getRootView();
         idle();
-        assertEquals(80, a.cards.size());
+        assertEquals(192, a.cards.size());
+        assertEquals(80, a.deck().size());
+        a.setLetter("B"); idle();
+        assertEquals(112, a.deck().size());
+        shot(root, "0-letter-b");
+        a.flip(); ShadowLooper.idleMainLooper(); Thread.sleep(500); idle();
+        shot(root, "0-letter-b-back");
+        a.setLetter("Lahat"); idle();
+        assertEquals(192, a.deck().size());
+        a.setLetter("A"); idle();
         shot(root, "1-front");
         a.flip(); ShadowLooper.idleMainLooper(); Thread.sleep(500); idle();
         assertTrue(a.flipped);
@@ -60,6 +69,11 @@ public class AppTest {
         shot(root, "5-list");
         a.openCard("avl-tree"); idle();
         assertEquals("avl-tree", a.deck().get(a.idx));
+        a.openCard("bloom-filter"); idle();
+        assertEquals("B", a.letter);
+        assertEquals("bloom-filter", a.deck().get(a.idx));
+        a.setMode(1); idle();
+        for (int i = 0; i < 20; i++) { a.newQ(); assertEquals("B", a.qAns.l); for (MainActivity.Card o : a.qOpts) assertEquals("B", o.l); }
         // lahat ng larawan ay nababasa
         for (MainActivity.Card c : a.cards) assertNotNull(c.id, a.decode(c.id, 200));
         ctl.pause().stop().destroy();
